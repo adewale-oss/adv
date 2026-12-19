@@ -1,0 +1,2245 @@
+[
+ {
+  "model": "school.student",
+  "pk": 1,
+  "fields": {
+   "name": "Uche Sani",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 1,
+  "fields": {
+   "student": 1,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 1,
+  "fields": {
+   "invoice": 1,
+   "amount": "56000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 2,
+  "fields": {
+   "invoice": 1,
+   "amount": "129000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 2,
+  "fields": {
+   "student": 1,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 2,
+  "fields": {
+   "name": "Kemi Uba",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 3,
+  "fields": {
+   "student": 2,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 3,
+  "fields": {
+   "invoice": 3,
+   "amount": "56000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 4,
+  "fields": {
+   "invoice": 3,
+   "amount": "129000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 4,
+  "fields": {
+   "student": 2,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 5,
+  "fields": {
+   "invoice": 4,
+   "amount": "56000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 6,
+  "fields": {
+   "invoice": 4,
+   "amount": "64000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 7,
+  "fields": {
+   "invoice": 4,
+   "amount": "65000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 3,
+  "fields": {
+   "name": "Ola Musa",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 5,
+  "fields": {
+   "student": 3,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 8,
+  "fields": {
+   "invoice": 5,
+   "amount": "185000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 6,
+  "fields": {
+   "student": 3,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 4,
+  "fields": {
+   "name": "Dapo Eze",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 7,
+  "fields": {
+   "student": 4,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 9,
+  "fields": {
+   "invoice": 7,
+   "amount": "56000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 10,
+  "fields": {
+   "invoice": 7,
+   "amount": "64000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 11,
+  "fields": {
+   "invoice": 7,
+   "amount": "20000.00",
+   "paid_on": "2026-02-19"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 8,
+  "fields": {
+   "student": 4,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 12,
+  "fields": {
+   "invoice": 8,
+   "amount": "56000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 13,
+  "fields": {
+   "invoice": 8,
+   "amount": "64000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 5,
+  "fields": {
+   "name": "Chika Okoro",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 9,
+  "fields": {
+   "student": 5,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 14,
+  "fields": {
+   "invoice": 9,
+   "amount": "185000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 10,
+  "fields": {
+   "student": 5,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 15,
+  "fields": {
+   "invoice": 10,
+   "amount": "56000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 16,
+  "fields": {
+   "invoice": 10,
+   "amount": "129000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 6,
+  "fields": {
+   "name": "Ada Musa",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 11,
+  "fields": {
+   "student": 6,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 12,
+  "fields": {
+   "student": 6,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 17,
+  "fields": {
+   "invoice": 12,
+   "amount": "92000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 18,
+  "fields": {
+   "invoice": 12,
+   "amount": "93000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 7,
+  "fields": {
+   "name": "Hauwa Musa",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 13,
+  "fields": {
+   "student": 7,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 14,
+  "fields": {
+   "student": 7,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 19,
+  "fields": {
+   "invoice": 14,
+   "amount": "56000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 20,
+  "fields": {
+   "invoice": 14,
+   "amount": "39000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 21,
+  "fields": {
+   "invoice": 14,
+   "amount": "27000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 8,
+  "fields": {
+   "name": "Gozie Sani",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 15,
+  "fields": {
+   "student": 8,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 16,
+  "fields": {
+   "student": 8,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 9,
+  "fields": {
+   "name": "Ese Uba",
+   "class_name": "JSS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 17,
+  "fields": {
+   "student": 9,
+   "term": "2026-T1",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 18,
+  "fields": {
+   "student": 9,
+   "term": "2026-T2",
+   "amount": "185000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 22,
+  "fields": {
+   "invoice": 18,
+   "amount": "56000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 23,
+  "fields": {
+   "invoice": 18,
+   "amount": "64000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 24,
+  "fields": {
+   "invoice": 18,
+   "amount": "65000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 10,
+  "fields": {
+   "name": "Nneka Adeyemi",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 19,
+  "fields": {
+   "student": 10,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 25,
+  "fields": {
+   "invoice": 19,
+   "amount": "58000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 26,
+  "fields": {
+   "invoice": 19,
+   "amount": "41000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 20,
+  "fields": {
+   "student": 10,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 27,
+  "fields": {
+   "invoice": 20,
+   "amount": "58000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 28,
+  "fields": {
+   "invoice": 20,
+   "amount": "41000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 29,
+  "fields": {
+   "invoice": 20,
+   "amount": "29000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 11,
+  "fields": {
+   "name": "Bayo Okoro",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 21,
+  "fields": {
+   "student": 11,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 30,
+  "fields": {
+   "invoice": 21,
+   "amount": "58000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 31,
+  "fields": {
+   "invoice": 21,
+   "amount": "68000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 32,
+  "fields": {
+   "invoice": 21,
+   "amount": "21000.00",
+   "paid_on": "2026-02-19"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 22,
+  "fields": {
+   "student": 11,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 12,
+  "fields": {
+   "name": "Zainab Musa",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 23,
+  "fields": {
+   "student": 12,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 33,
+  "fields": {
+   "invoice": 23,
+   "amount": "195000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 24,
+  "fields": {
+   "student": 12,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 34,
+  "fields": {
+   "invoice": 24,
+   "amount": "58000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 35,
+  "fields": {
+   "invoice": 24,
+   "amount": "68000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 36,
+  "fields": {
+   "invoice": 24,
+   "amount": "21000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 13,
+  "fields": {
+   "name": "Lami Adeyemi",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 25,
+  "fields": {
+   "student": 13,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 37,
+  "fields": {
+   "invoice": 25,
+   "amount": "98000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 38,
+  "fields": {
+   "invoice": 25,
+   "amount": "48000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 39,
+  "fields": {
+   "invoice": 25,
+   "amount": "49000.00",
+   "paid_on": "2026-02-19"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 26,
+  "fields": {
+   "student": 13,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 40,
+  "fields": {
+   "invoice": 26,
+   "amount": "58000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 14,
+  "fields": {
+   "name": "Musa Etim",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 27,
+  "fields": {
+   "student": 14,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 41,
+  "fields": {
+   "invoice": 27,
+   "amount": "58000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 42,
+  "fields": {
+   "invoice": 27,
+   "amount": "137000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 28,
+  "fields": {
+   "student": 14,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 43,
+  "fields": {
+   "invoice": 28,
+   "amount": "195000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 15,
+  "fields": {
+   "name": "Ife Sani",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 29,
+  "fields": {
+   "student": 15,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 30,
+  "fields": {
+   "student": 15,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 44,
+  "fields": {
+   "invoice": 30,
+   "amount": "98000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 45,
+  "fields": {
+   "invoice": 30,
+   "amount": "97000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 16,
+  "fields": {
+   "name": "Bayo Obi",
+   "class_name": "JSS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 31,
+  "fields": {
+   "student": 16,
+   "term": "2026-T1",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 46,
+  "fields": {
+   "invoice": 31,
+   "amount": "98000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 47,
+  "fields": {
+   "invoice": 31,
+   "amount": "97000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 32,
+  "fields": {
+   "student": 16,
+   "term": "2026-T2",
+   "amount": "195000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 48,
+  "fields": {
+   "invoice": 32,
+   "amount": "195000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 17,
+  "fields": {
+   "name": "Nneka Bello",
+   "class_name": "JSS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 33,
+  "fields": {
+   "student": 17,
+   "term": "2026-T1",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 34,
+  "fields": {
+   "student": 17,
+   "term": "2026-T2",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 49,
+  "fields": {
+   "invoice": 34,
+   "amount": "105000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 50,
+  "fields": {
+   "invoice": 34,
+   "amount": "52000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 18,
+  "fields": {
+   "name": "Ese Okoro",
+   "class_name": "JSS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 35,
+  "fields": {
+   "student": 18,
+   "term": "2026-T1",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 51,
+  "fields": {
+   "invoice": 35,
+   "amount": "105000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 36,
+  "fields": {
+   "student": 18,
+   "term": "2026-T2",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 19,
+  "fields": {
+   "name": "Bayo Eze",
+   "class_name": "JSS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 37,
+  "fields": {
+   "student": 19,
+   "term": "2026-T1",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 52,
+  "fields": {
+   "invoice": 37,
+   "amount": "63000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 53,
+  "fields": {
+   "invoice": 37,
+   "amount": "44000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 38,
+  "fields": {
+   "student": 19,
+   "term": "2026-T2",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 20,
+  "fields": {
+   "name": "Bayo Obi",
+   "class_name": "JSS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 39,
+  "fields": {
+   "student": 20,
+   "term": "2026-T1",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 54,
+  "fields": {
+   "invoice": 39,
+   "amount": "63000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 55,
+  "fields": {
+   "invoice": 39,
+   "amount": "74000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 40,
+  "fields": {
+   "student": 20,
+   "term": "2026-T2",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 56,
+  "fields": {
+   "invoice": 40,
+   "amount": "63000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 57,
+  "fields": {
+   "invoice": 40,
+   "amount": "74000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 58,
+  "fields": {
+   "invoice": 40,
+   "amount": "73000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 21,
+  "fields": {
+   "name": "Peju Uba",
+   "class_name": "JSS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 41,
+  "fields": {
+   "student": 21,
+   "term": "2026-T1",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 59,
+  "fields": {
+   "invoice": 41,
+   "amount": "63000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 60,
+  "fields": {
+   "invoice": 41,
+   "amount": "74000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 42,
+  "fields": {
+   "student": 21,
+   "term": "2026-T2",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 22,
+  "fields": {
+   "name": "Chika Musa",
+   "class_name": "JSS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 43,
+  "fields": {
+   "student": 22,
+   "term": "2026-T1",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 61,
+  "fields": {
+   "invoice": 43,
+   "amount": "63000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 62,
+  "fields": {
+   "invoice": 43,
+   "amount": "74000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 44,
+  "fields": {
+   "student": 22,
+   "term": "2026-T2",
+   "amount": "210000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 63,
+  "fields": {
+   "invoice": 44,
+   "amount": "63000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 64,
+  "fields": {
+   "invoice": 44,
+   "amount": "74000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 65,
+  "fields": {
+   "invoice": 44,
+   "amount": "36000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 23,
+  "fields": {
+   "name": "Dapo Obi",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 45,
+  "fields": {
+   "student": 23,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 66,
+  "fields": {
+   "invoice": 45,
+   "amount": "72000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 67,
+  "fields": {
+   "invoice": 45,
+   "amount": "168000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 46,
+  "fields": {
+   "student": 23,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 24,
+  "fields": {
+   "name": "Femi Bello",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 47,
+  "fields": {
+   "student": 24,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 48,
+  "fields": {
+   "student": 24,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 68,
+  "fields": {
+   "invoice": 48,
+   "amount": "240000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 25,
+  "fields": {
+   "name": "Ola Etim",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 49,
+  "fields": {
+   "student": 25,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 69,
+  "fields": {
+   "invoice": 49,
+   "amount": "120000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 70,
+  "fields": {
+   "invoice": 49,
+   "amount": "36000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 71,
+  "fields": {
+   "invoice": 49,
+   "amount": "84000.00",
+   "paid_on": "2026-02-19"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 50,
+  "fields": {
+   "student": 25,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 72,
+  "fields": {
+   "invoice": 50,
+   "amount": "120000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 73,
+  "fields": {
+   "invoice": 50,
+   "amount": "120000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 26,
+  "fields": {
+   "name": "Wale Obi",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 51,
+  "fields": {
+   "student": 26,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 74,
+  "fields": {
+   "invoice": 51,
+   "amount": "120000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 75,
+  "fields": {
+   "invoice": 51,
+   "amount": "60000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 76,
+  "fields": {
+   "invoice": 51,
+   "amount": "60000.00",
+   "paid_on": "2026-02-19"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 52,
+  "fields": {
+   "student": 26,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 77,
+  "fields": {
+   "invoice": 52,
+   "amount": "72000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 78,
+  "fields": {
+   "invoice": 52,
+   "amount": "84000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 79,
+  "fields": {
+   "invoice": 52,
+   "amount": "84000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 27,
+  "fields": {
+   "name": "Hauwa Eze",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 53,
+  "fields": {
+   "student": 27,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 54,
+  "fields": {
+   "student": 27,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 28,
+  "fields": {
+   "name": "Zainab Ogun",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 55,
+  "fields": {
+   "student": 28,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 80,
+  "fields": {
+   "invoice": 55,
+   "amount": "72000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 81,
+  "fields": {
+   "invoice": 55,
+   "amount": "168000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 56,
+  "fields": {
+   "student": 28,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 29,
+  "fields": {
+   "name": "Yemi Etim",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 57,
+  "fields": {
+   "student": 29,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 58,
+  "fields": {
+   "student": 29,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 82,
+  "fields": {
+   "invoice": 58,
+   "amount": "72000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 83,
+  "fields": {
+   "invoice": 58,
+   "amount": "50000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 30,
+  "fields": {
+   "name": "Lami Etim",
+   "class_name": "SS1"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 59,
+  "fields": {
+   "student": 30,
+   "term": "2026-T1",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 84,
+  "fields": {
+   "invoice": 59,
+   "amount": "120000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 85,
+  "fields": {
+   "invoice": 59,
+   "amount": "36000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 86,
+  "fields": {
+   "invoice": 59,
+   "amount": "84000.00",
+   "paid_on": "2026-02-19"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 60,
+  "fields": {
+   "student": 30,
+   "term": "2026-T2",
+   "amount": "240000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 87,
+  "fields": {
+   "invoice": 60,
+   "amount": "72000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 88,
+  "fields": {
+   "invoice": 60,
+   "amount": "50000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 89,
+  "fields": {
+   "invoice": 60,
+   "amount": "59000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 31,
+  "fields": {
+   "name": "Chika Bello",
+   "class_name": "SS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 61,
+  "fields": {
+   "student": 31,
+   "term": "2026-T1",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 62,
+  "fields": {
+   "student": 31,
+   "term": "2026-T2",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 90,
+  "fields": {
+   "invoice": 62,
+   "amount": "76000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 91,
+  "fields": {
+   "invoice": 62,
+   "amount": "54000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 92,
+  "fields": {
+   "invoice": 62,
+   "amount": "125000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 32,
+  "fields": {
+   "name": "Lami Etim",
+   "class_name": "SS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 63,
+  "fields": {
+   "student": 32,
+   "term": "2026-T1",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 93,
+  "fields": {
+   "invoice": 63,
+   "amount": "128000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 94,
+  "fields": {
+   "invoice": 63,
+   "amount": "127000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 64,
+  "fields": {
+   "student": 32,
+   "term": "2026-T2",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 33,
+  "fields": {
+   "name": "Kemi Adeyemi",
+   "class_name": "SS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 65,
+  "fields": {
+   "student": 33,
+   "term": "2026-T1",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 95,
+  "fields": {
+   "invoice": 65,
+   "amount": "76000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 96,
+  "fields": {
+   "invoice": 65,
+   "amount": "179000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 66,
+  "fields": {
+   "student": 33,
+   "term": "2026-T2",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 97,
+  "fields": {
+   "invoice": 66,
+   "amount": "76000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 98,
+  "fields": {
+   "invoice": 66,
+   "amount": "90000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 34,
+  "fields": {
+   "name": "Ese Adeyemi",
+   "class_name": "SS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 67,
+  "fields": {
+   "student": 34,
+   "term": "2026-T1",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 99,
+  "fields": {
+   "invoice": 67,
+   "amount": "76000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 100,
+  "fields": {
+   "invoice": 67,
+   "amount": "179000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 68,
+  "fields": {
+   "student": 34,
+   "term": "2026-T2",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 101,
+  "fields": {
+   "invoice": 68,
+   "amount": "255000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 35,
+  "fields": {
+   "name": "Hauwa Adeyemi",
+   "class_name": "SS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 69,
+  "fields": {
+   "student": 35,
+   "term": "2026-T1",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 70,
+  "fields": {
+   "student": 35,
+   "term": "2026-T2",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 36,
+  "fields": {
+   "name": "Dapo Adeyemi",
+   "class_name": "SS2"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 71,
+  "fields": {
+   "student": 36,
+   "term": "2026-T1",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 72,
+  "fields": {
+   "student": 36,
+   "term": "2026-T2",
+   "amount": "255000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 102,
+  "fields": {
+   "invoice": 72,
+   "amount": "76000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 103,
+  "fields": {
+   "invoice": 72,
+   "amount": "90000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 37,
+  "fields": {
+   "name": "Lami Adeyemi",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 73,
+  "fields": {
+   "student": 37,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 104,
+  "fields": {
+   "invoice": 73,
+   "amount": "280000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 74,
+  "fields": {
+   "student": 37,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 105,
+  "fields": {
+   "invoice": 74,
+   "amount": "84000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 106,
+  "fields": {
+   "invoice": 74,
+   "amount": "59000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 107,
+  "fields": {
+   "invoice": 74,
+   "amount": "137000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 38,
+  "fields": {
+   "name": "Uche Obi",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 75,
+  "fields": {
+   "student": 38,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 76,
+  "fields": {
+   "student": 38,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 108,
+  "fields": {
+   "invoice": 76,
+   "amount": "140000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 109,
+  "fields": {
+   "invoice": 76,
+   "amount": "42000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 110,
+  "fields": {
+   "invoice": 76,
+   "amount": "49000.00",
+   "paid_on": "2026-06-19"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 39,
+  "fields": {
+   "name": "Kemi Etim",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 77,
+  "fields": {
+   "student": 39,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 111,
+  "fields": {
+   "invoice": 77,
+   "amount": "140000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 78,
+  "fields": {
+   "student": 39,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 112,
+  "fields": {
+   "invoice": 78,
+   "amount": "280000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 40,
+  "fields": {
+   "name": "Femi Sani",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 79,
+  "fields": {
+   "student": 40,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 113,
+  "fields": {
+   "invoice": 79,
+   "amount": "84000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 114,
+  "fields": {
+   "invoice": 79,
+   "amount": "98000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 80,
+  "fields": {
+   "student": 40,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 41,
+  "fields": {
+   "name": "Ada Sani",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 81,
+  "fields": {
+   "student": 41,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 115,
+  "fields": {
+   "invoice": 81,
+   "amount": "84000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 116,
+  "fields": {
+   "invoice": 81,
+   "amount": "196000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 82,
+  "fields": {
+   "student": 41,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 117,
+  "fields": {
+   "invoice": 82,
+   "amount": "140000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 118,
+  "fields": {
+   "invoice": 82,
+   "amount": "140000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 42,
+  "fields": {
+   "name": "Musa Musa",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 83,
+  "fields": {
+   "student": 42,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 119,
+  "fields": {
+   "invoice": 83,
+   "amount": "280000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 84,
+  "fields": {
+   "student": 42,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 120,
+  "fields": {
+   "invoice": 84,
+   "amount": "140000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 121,
+  "fields": {
+   "invoice": 84,
+   "amount": "140000.00",
+   "paid_on": "2026-05-30"
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 43,
+  "fields": {
+   "name": "Tobi Ogun",
+   "class_name": "SS3"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 85,
+  "fields": {
+   "student": 43,
+   "term": "2026-T1",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 122,
+  "fields": {
+   "invoice": 85,
+   "amount": "140000.00",
+   "paid_on": "2026-01-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 123,
+  "fields": {
+   "invoice": 85,
+   "amount": "140000.00",
+   "paid_on": "2026-01-30"
+  }
+ },
+ {
+  "model": "school.invoice",
+  "pk": 86,
+  "fields": {
+   "student": 43,
+   "term": "2026-T2",
+   "amount": "280000.00"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 124,
+  "fields": {
+   "invoice": 86,
+   "amount": "84000.00",
+   "paid_on": "2026-05-10"
+  }
+ },
+ {
+  "model": "school.payment",
+  "pk": 125,
+  "fields": {
+   "invoice": 86,
+   "amount": "196000.00",
+   "paid_on": "2026-05-30"
+  }
+ }
+]

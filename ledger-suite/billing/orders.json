@@ -1,0 +1,8 @@
+[
+  {"customer": "Adaeze Stores", "item": "Rice 50kg bag", "qty": 4, "unit_price": 72000},
+  {"customer": "Adaeze Stores", "item": "Palm oil 5L", "qty": 10, "unit_price": 11800},
+  {"customer": "Bola Logistics", "item": "Diesel 25L", "qty": 6, "unit_price": 31500},
+  {"customer": "Chidi Pharmacy", "item": "Printer paper (box)", "qty": 3, "unit_price": 18750.5},
+  {"customer": "Chidi Pharmacy", "item": "Toner cartridge", "qty": 2, "unit_price": 46000},
+  {"customer": "Danjuma Farms", "item": "Fertiliser 50kg", "qty": 12, "unit_price": 38000}
+]

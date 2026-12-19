@@ -1,0 +1,41 @@
+ticket_id,event,tier,price,quantity,status
+T1001,Tech Summit Abuja,regular,15000.00,2,paid
+T1002,Afrobeats Night Lagos,regular,15000.00,4,paid
+T1003,Jazz on the Lagoon,regular,15000.00,4,paid
+T1004,Afrobeats Night Lagos,vip,50000.00,2,paid
+T1005,Comedy Fest PH,regular,15000.00,2,paid
+T1006,Tech Summit Abuja,table,250000.00,1,paid
+T1007,Comedy Fest PH,table,250000.00,1,paid
+T1008,Afrobeats Night Lagos,regular,15000.00,1,refunded
+T1009,Afrobeats Night Lagos,regular,15000.00,1,paid
+T1010,Jazz on the Lagoon,regular,15000.00,2,refunded
+T1011,Afrobeats Night Lagos,vip,50000.00,4,paid
+T1012,Comedy Fest PH,table,250000.00,1,paid
+T1013,Jazz on the Lagoon,regular,15000.00,3,paid
+T1014,Jazz on the Lagoon,regular,15000.00,3,paid
+T1015,Comedy Fest PH,vip,50000.00,3,paid
+T1016,Afrobeats Night Lagos,regular,15000.00,1,paid
+T1017,Afrobeats Night Lagos,regular,15000.00,1,paid
+T1018,Afrobeats Night Lagos,vip,50000.00,4,refunded
+T1019,Afrobeats Night Lagos,table,250000.00,1,paid
+T1020,Tech Summit Abuja,vip,50000.00,3,paid
+T1021,Comedy Fest PH,vip,50000.00,2,paid
+T1022,Jazz on the Lagoon,vip,50000.00,3,paid
+T1023,Jazz on the Lagoon,regular,15000.00,2,paid
+T1024,Jazz on the Lagoon,vip,50000.00,1,refunded
+T1025,Jazz on the Lagoon,regular,15000.00,4,paid
+T1026,Jazz on the Lagoon,table,250000.00,1,paid
+T1027,Jazz on the Lagoon,vip,50000.00,1,paid
+T1028,Comedy Fest PH,table,250000.00,1,paid
+T1029,Comedy Fest PH,regular,15000.00,2,refunded
+T1030,Afrobeats Night Lagos,regular,15000.00,4,refunded
+T1031,Comedy Fest PH,vip,50000.00,1,paid
+T1032,Afrobeats Night Lagos,regular,15000.00,1,paid
+T1033,Afrobeats Night Lagos,regular,15000.00,3,refunded
+T1034,Comedy Fest PH,regular,15000.00,2,paid
+T1035,Tech Summit Abuja,regular,15000.00,1,paid
+T1036,Comedy Fest PH,regular,15000.00,3,paid
+T1037,Tech Summit Abuja,regular,15000.00,1,refunded
+T1038,Comedy Fest PH,regular,15000.00,4,paid
+T1039,Tech Summit Abuja,regular,15000.00,3,paid
+T1040,Jazz on the Lagoon,regular,15000.00,2,paid

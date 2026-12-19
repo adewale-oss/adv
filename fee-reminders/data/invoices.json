@@ -1,0 +1,98 @@
+[
+ {
+  "number": "INV-2401",
+  "customer": "Adaeze Stores",
+  "email": "accounts@adaeze-stores.example",
+  "amount": 87500.5,
+  "due": "2026-11-16",
+  "paid": true
+ },
+ {
+  "number": "INV-2402",
+  "customer": "Bola Logistics",
+  "email": "finance@bolalogistics.example",
+  "amount": 310000,
+  "due": "2026-11-07",
+  "paid": false
+ },
+ {
+  "number": "INV-2403",
+  "customer": "Chidi Pharmacy",
+  "email": "chidi@chidipharm.example",
+  "amount": 250000,
+  "due": "2026-11-26",
+  "paid": false
+ },
+ {
+  "number": "INV-2404",
+  "customer": "Danjuma Farms",
+  "email": "pay@danjumafarms.example",
+  "amount": 120000,
+  "due": "2027-01-13",
+  "paid": false
+ },
+ {
+  "number": "INV-2405",
+  "customer": "Ebi Fashion",
+  "email": "ebi@ebifashion.example",
+  "amount": 45000,
+  "due": "2026-11-06",
+  "paid": false
+ },
+ {
+  "number": "INV-2406",
+  "customer": "Funmi Catering",
+  "email": "funmi@funmicatering.example",
+  "amount": 250000,
+  "due": "2026-11-02",
+  "paid": true
+ },
+ {
+  "number": "INV-2407",
+  "customer": "Gbenga Motors",
+  "email": "accounts@gbengamotors.example",
+  "amount": 87500.5,
+  "due": "2026-12-06",
+  "paid": false
+ },
+ {
+  "number": "INV-2408",
+  "customer": "Hassan Electricals",
+  "email": "hassan@hassanelec.example",
+  "amount": 45000,
+  "due": "2027-01-17",
+  "paid": false
+ },
+ {
+  "number": "INV-2409",
+  "customer": "Ijeoma Bakery",
+  "email": "ije@ijeomabakery.example",
+  "amount": 18750,
+  "due": "2026-11-15",
+  "paid": false
+ },
+ {
+  "number": "INV-2410",
+  "customer": "Jide Prints",
+  "email": "jide@jideprints.example",
+  "amount": 87500.5,
+  "due": "2026-12-05",
+  "paid": false
+ },
+ {
+  "number": "INV-2411",
+  "customer": "Kano Textiles",
+  "email": "ar@kanotextiles.example",
+  "amount": 120000,
+  "due": "2026-11-18",
+  "paid": true
+ },
+ {
+  "number": "INV-2412",
+  "customer": "Lola Spa",
+  "email": "lola@lolaspa.example",
+  "amount": 45000,
+  "due": "2027-01-21",
+  "paid": false
+ }
+]
